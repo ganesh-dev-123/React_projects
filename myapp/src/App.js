@@ -1,0 +1,12 @@
+import './App.css';
+import Page from './pages/Page.js';
+
+function App(){
+  return(
+    <div>
+      <Page />
+    </div>
+  )
+}
+
+export default App;
